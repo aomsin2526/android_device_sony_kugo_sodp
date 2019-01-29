@@ -26,5 +26,8 @@ TARGET_KERNEL_CONFIG := loire_kugo_defconfig
 BOARD_SYSTEMIMAGE_PARTITION_SIZE := 6197084160
 BOARD_USERDATAIMAGE_PARTITION_SIZE := 23894933504
 
+# SELinux
+BOARD_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+
 # Inherit from the proprietary version
 include vendor/sony/kugo/BoardConfigVendor.mk

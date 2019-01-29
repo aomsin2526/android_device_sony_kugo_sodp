@@ -1,0 +1,2 @@
+# /dev
+type tof_device, dev_type;
