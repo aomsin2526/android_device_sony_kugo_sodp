@@ -59,11 +59,5 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/idc/clearpad.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/clearpad.idc
 
-# USB PID
-PRODUCT_PROPERTY_OVERRIDES += ro.vendor.usb.pid_suffix=1E8
-
-# SEMC
-PRODUCT_PROPERTY_OVERRIDES += ro.semc.product.model=F5321
-
 # Inherit from loire-common
 $(call inherit-product, device/sony/loire-common/platform.mk)

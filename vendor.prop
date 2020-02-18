@@ -1,0 +1,5 @@
+# SEMC
+ro.semc.product.model=F5321
+
+# USB
+ro.vendor.usb.pid_suffix=1E8
