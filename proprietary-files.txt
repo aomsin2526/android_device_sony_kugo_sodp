@@ -9,6 +9,22 @@ etc/acdbdata/Sony/Sony_loire_Hdmi_cal.acdb
 etc/acdbdata/Sony/Sony_loire_Headset_cal.acdb
 etc/acdbdata/Sony/Sony_loire_Speaker_cal.acdb
 
+# Camera chromatix - from SW_BINARIES_FOR_XPERIA_ANDROID_9.0_2.3.2_V9_LOIRE
+odm/lib/libchromatix_imx241_common.so|6bd22fdda7a4cd7b66bff9d6e51822694aa256ee
+odm/lib/libchromatix_imx241_cpp_liveshot.so|fdbbfae69d044287a8abba984b68cf7ceebeba46
+odm/lib/libchromatix_imx241_cpp_preview.so|259f94754a5b4bfa41cfd990e6dc82ddb5c519ee
+odm/lib/libchromatix_imx241_cpp_snapshot.so|eaa75964c10ad3848df8a7e8029fa1536f3fed54
+odm/lib/libchromatix_imx241_cpp_video.so|9dbea508493e0f95a58c1c69f968776607293b7a
+odm/lib/libchromatix_imx241_default_preview.so|29b45c071fdef5155666f6b17dfba13e6536f014
+odm/lib/libchromatix_imx241_default_video.so|173da8092149b620e0c134b95250edf6d0c43019
+odm/lib/libchromatix_imx241_postproc.so|a3175331192b56d8e2aab5078f6be8c848ce72ea
+odm/lib/libchromatix_imx241_preview.so|0eaad9732bca5374c3fbad82b531b2694e6d8e90
+odm/lib/libchromatix_imx241_snapshot.so|e464a850ba09de0403017e70df7ace63d6666359
+odm/lib/libchromatix_imx241_video.so|5de67daa815257e22324844569bbac4d0a3b2500
+
+# Camera sensors - from SW_BINARIES_FOR_XPERIA_ANDROID_9.0_2.3.2_V9_LOIRE
+odm/lib/libmmcamera_imx241.so|4be798a7457eb30f2277aba64b501da403145b00
+
 # Charger
 vendor/bin/hvdcp_opti
 
