@@ -19,6 +19,9 @@ include device/sony/loire-common/BoardConfigCommon.mk
 
 DEVICE_PATH := device/sony/kugo
 
+# Camera
+TARGET_USES_CASH_EXTENSION := true
+
 # Display
 TARGET_SCREEN_DENSITY := 320
 
