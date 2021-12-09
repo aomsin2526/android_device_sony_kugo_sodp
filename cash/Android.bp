@@ -46,3 +46,17 @@ cc_library_shared {
     ],
     header_libs: ["libhardware_headers"],
 }
+
+cc_library_shared {
+    name: "libpolyreg",
+    vendor: true,
+
+    local_include_dirs: ["include"],
+    export_include_dirs: ["include"],
+
+    srcs: ["polyreg.c"],
+    shared_libs: [
+        "libcutils",
+        "liblog",
+    ],
+}
