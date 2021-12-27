@@ -1,13 +1,13 @@
 # All unpinned blobs below are extracted from F5321_Customized CE1_1304-8434_34.4.A.2.118_R2E
 
 # Audio ACDB
-etc/acdbdata/Sony/Sony_loire_Bluetooth_cal.acdb
-etc/acdbdata/Sony/Sony_loire_General_cal.acdb
-etc/acdbdata/Sony/Sony_loire_Global_cal.acdb
-etc/acdbdata/Sony/Sony_loire_Handset_cal.acdb
-etc/acdbdata/Sony/Sony_loire_Hdmi_cal.acdb
-etc/acdbdata/Sony/Sony_loire_Headset_cal.acdb
-etc/acdbdata/Sony/Sony_loire_Speaker_cal.acdb
+etc/acdbdata/Sony/Sony_loire_Bluetooth_cal.acdb:vendor/etc/acdbdata/Sony_loire_Bluetooth_cal.acdb
+etc/acdbdata/Sony/Sony_loire_General_cal.acdb:vendor/etc/acdbdata/Sony_loire_General_cal.acdb
+etc/acdbdata/Sony/Sony_loire_Global_cal.acdb:vendor/etc/acdbdata/Sony_loire_Global_cal.acdb
+etc/acdbdata/Sony/Sony_loire_Handset_cal.acdb:vendor/etc/acdbdata/Sony_loire_Handset_cal.acdb
+etc/acdbdata/Sony/Sony_loire_Hdmi_cal.acdb:vendor/etc/acdbdata/Sony_loire_Hdmi_cal.acdb
+etc/acdbdata/Sony/Sony_loire_Headset_cal.acdb:vendor/etc/acdbdata/Sony_loire_Headset_cal.acdb
+etc/acdbdata/Sony/Sony_loire_Speaker_cal.acdb:vendor/etc/acdbdata/Sony_loire_Speaker_cal.acdb
 
 # Camera chromatix - from SW_BINARIES_FOR_XPERIA_ANDROID_9.0_2.3.2_V9_LOIRE
 odm/lib/libchromatix_imx241_common.so|6bd22fdda7a4cd7b66bff9d6e51822694aa256ee
