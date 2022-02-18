@@ -23,7 +23,7 @@ DEVICE_PATH := device/sony/kugo
 TARGET_USES_CASH_EXTENSION := true
 
 # Display
-TARGET_SCREEN_DENSITY := 320
+TARGET_SCREEN_DENSITY := 300
 
 # Kernel
 TARGET_KERNEL_CONFIG := loire_kugo_defconfig
