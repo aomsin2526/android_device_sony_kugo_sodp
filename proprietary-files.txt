@@ -32,6 +32,6 @@ vendor/bin/hvdcp_opti
 vendor/bin/qns
 
 # Touchscreen
-system/etc/firmware/touch_module_id_0xa0.img
-system/etc/firmware/touch_module_id_0xa1.img
-system/etc/firmware/touch_module_id_0xa2.img
+system/etc/firmware/touch_module_id_0xa0.img:vendor/firmware/touch_module_id_0xa0.img
+system/etc/firmware/touch_module_id_0xa1.img:vendor/firmware/touch_module_id_0xa1.img
+system/etc/firmware/touch_module_id_0xa2.img:vendor/firmware/touch_module_id_0xa2.img
