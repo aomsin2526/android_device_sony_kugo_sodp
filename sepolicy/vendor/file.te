@@ -6,4 +6,3 @@ type cashsvr_socket, file_type;
 
 # /sys
 type sysfs_input_name, sysfs_type, fs_type;
-type sysfs_tof_rgbcir, sysfs_type, fs_type;

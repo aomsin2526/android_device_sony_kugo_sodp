@@ -7,7 +7,6 @@ get_prop(cashsvr, vendor_cash_prop)
 
 unix_socket_connect(cashsvr, tad, tad)
 
-#============= cashsvr ==============
 allow cashsvr cashsvr_socket:dir rw_dir_perms;
 allow cashsvr cashsvr_socket:sock_file create_file_perms;
 allow cashsvr cashsvr_vendor_data_file:dir rw_dir_perms;
@@ -15,6 +14,6 @@ allow cashsvr cashsvr_vendor_data_file:file create_file_perms;
 allow cashsvr input_device:dir search;
 allow cashsvr self:capability { chown setuid };
 allow cashsvr sysfs_input_name:file r_file_perms;
-allow cashsvr sysfs_tof_rgbcir:dir r_dir_perms;
-allow cashsvr sysfs_tof_rgbcir:file { rw_file_perms setattr };
+allow cashsvr sysfs_laser:dir r_dir_perms;
+allow cashsvr sysfs_laser:file { rw_file_perms setattr };
 allow cashsvr tof_device:chr_file r_file_perms;
