@@ -1,0 +1,6 @@
+# All unpinned blobs below are extracted from F5321_Customized CE1_1304-8434_34.4.A.2.118_R2E
+
+# Touchscreen
+system/etc/firmware/touch_module_id_0xa0.img:recovery/root/vendor/firmware/touch_module_id_0xa0.img
+system/etc/firmware/touch_module_id_0xa1.img:recovery/root/vendor/firmware/touch_module_id_0xa1.img
+system/etc/firmware/touch_module_id_0xa2.img:recovery/root/vendor/firmware/touch_module_id_0xa2.img
