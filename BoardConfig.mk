@@ -16,7 +16,7 @@ TARGET_USES_CASH_EXTENSION := true
 TARGET_SCREEN_DENSITY := 300
 
 # Kernel
-TARGET_KERNEL_CONFIG := loire_kugo_defconfig
+TARGET_KERNEL_CONFIG += vendor/sony/kugo.config
 
 # Partition sizes
 BOARD_SYSTEMIMAGE_PARTITION_SIZE := 6197084160
