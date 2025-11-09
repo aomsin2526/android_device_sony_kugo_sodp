@@ -18,6 +18,9 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 TARGET_SCREEN_HEIGHT := 1280
 TARGET_SCREEN_WIDTH := 720
 
+# ADB
+WITH_ADB_INSECURE := true
+
 # Device identifications
 PRODUCT_NAME := lineage_kugo
 PRODUCT_DEVICE := kugo
