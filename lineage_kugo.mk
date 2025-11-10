@@ -31,6 +31,5 @@ PRODUCT_MANUFACTURER := Sony
 PRODUCT_GMS_CLIENTID_BASE := android-sonymobile
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="F5321-user 8.0.0 34.4.A.0.364 2371171945 release-keys"
-
-BUILD_FINGERPRINT := Sony/F5321/F5321:8.0.0/34.4.A.0.364/2371171945:user/release-keys
+    BuildDesc="F5321-user 8.0.0 34.4.A.0.364 2371171945 release-keys" \
+    BuildFingerprint=Sony/F5321/F5321:8.0.0/34.4.A.0.364/2371171945:user/release-keys
